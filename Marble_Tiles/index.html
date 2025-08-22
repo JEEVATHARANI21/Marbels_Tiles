@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>ELDEC-SEL Enterprises — Premium Tiles</title>
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+  <div class="wrap">
+    
+    <header role="banner" aria-label="Main header">
+      <a class="brand" href="#home">
+        <img src="logo-yellow-v.png" alt="ELDEC-SEL Logo">
+        <strong style="letter-spacing:.6px"></strong>
+      </a>
+
+  <!-- Hamburger button (only visible on small screens) -->
+      <button id="menuToggle" aria-label="Toggle menu" class="menu-btn">
+        &#9776;
+      </button>
+
+      <nav role="navigation" aria-label="Primary" id="navbar">
+        <a href="#home" class="navlink">Home</a>
+        <a href="#about-tiles" class="navlink">About</a>
+        <a href="#products" class="navlink">Products</a>
+        <a href="#contact" class="navlink">Contact</a>
+      </nav>
+    </header>
+
+
+    <!-- HERO with background slideshow -->
+    <section id="home" class="hero" aria-label="Hero">
+      <div class="bg-layer" data-src="showroom.jpg"></div>
+      <div class="bg-layer" data-src="interiors.jpg"></div>
+      <div class="bg-layer" data-src="aisles.jpg"></div>
+      <div class="bg-layer" data-src="Artistically.jpg"></div>
+      <div class="overlay"></div>
+
+      <div class="hero-inner" style="z-index:3; margin-left:48px;">
+        <div class="eyebrow">Premium Ceramic & Porcelain</div>
+        <h1>Tiles crafted for spaces that last</h1>
+        <p class="lead">Durable finishes • Wide formats • Eco-conscious glazing — curated for architects & homeowners.</p>
+        <div class="actions">
+          <button class="btn primary" onclick="scrollToId('products')">Explore Collections</button>
+          <button class="btn" onclick="scrollToId('contact')">Request Quote</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT split section -->
+    <section id="about-tiles" class="block about-split" aria-label="About our tiles">
+      <div class="about-image">
+        <img src="showroom.jpg" alt="Premium tile showroom">
+      </div>
+      <div class="about-content">
+        <h2>About Our Tiles</h2>
+        <p class="about-para">Our tiles are crafted with precision using cutting-edge technology to ensure exceptional strength, consistent finish, and long-lasting performance.</p>
+        <p class="about-para">We offer a diverse range of designs — from polished marble effects to textured granites and durable porcelain surfaces — tailored for both residential and commercial projects.</p>
+        <p class="about-para">Every tile is rigorously tested for scratch resistance, water absorption, and slip safety, making them ideal for kitchens, living rooms, bathrooms, and high-traffic spaces.</p>
+        <p class="about-para">Whether you need timeless elegance or modern sophistication, our collections bring beauty and durability together seamlessly.</p>
+      </div>
+    </section>
+
+
+    <section id="about-tiles" class="block about-split" aria-label="About our tiles">
+      <div class="about-content">
+        <h2>About Our Tiles</h2>
+        <p class="about-para">Our tiles are crafted with precision using cutting-edge technology to ensure exceptional strength, consistent finish, and long-lasting performance.</p>
+        <p class="about-para">We offer a diverse range of designs — from polished marble effects to textured granites and durable porcelain surfaces — tailored for both residential and commercial projects.</p>
+        <p class="about-para">Every tile is rigorously tested for scratch resistance, water absorption, and slip safety, making them ideal for kitchens, living rooms, bathrooms, and high-traffic spaces.</p>
+        <p class="about-para">Whether you need timeless elegance or modern sophistication, our collections bring beauty and durability together seamlessly.</p>
+      </div>
+      <div class="about-image">
+        <img src="Artistically.jpg" alt="Premium tile showroom">
+      </div>
+    </section>
+
+
+    <!-- GALLERY slider -->
+    <section id="products" class="block" aria-label="Gallery and products">
+      <h3 style="color:var(--accent); margin:6px 0 8px">Featured Gallery</h3>
+
+      <div class="slider" id="gallerySlider" aria-label="Gallery slider">
+        <div class="slider-track" id="sliderTrack">
+          <div class="slide"><img src="showroom.jpg" alt=""></div>
+          <div class="slide"><img src="interiors.jpg" alt=""></div>
+          <div class="slide"><img src="aisles.jpg" alt=""></div>
+          <div class="slide"><img src="Artistically.jpg" alt=""></div>
+          <!-- duplicates for seamless looping -->
+          <div class="slide"><img src="showroom.jpg" alt=""></div>
+          <div class="slide"><img src="interiors.jpg" alt=""></div>
+        </div>
+
+        <h1 style="color:var(--accent); margin-top:20px">Showcasingourretailexperienceof overfiveDecades</h1> 
+            <p>Our showroom, which came into being in 1994, represents a standing business of over five decades. It is our endeavour to provide our customers with an experience that includes quality products and service, both in the retail and project categories. The current showroom area is spread over three floors, and boasts a wide range of collections that cater to all segments. We have an excellent product display and a top-class ambiance, including live displays of premium products.</p>
+
+        <div class="slider-controls" aria-hidden="false">
+          <button class="control" id="prevBtn" aria-label="Previous slide">&#9664;</button>
+          <button class="control" id="nextBtn" aria-label="Next slide">&#9654;</button>
+        </div>
+      </div>
+
+      <h3 style="color:var(--accent); margin-top:20px">Top Picks</h3>
+      <div class="products-grid" style="margin-top:12px">
+        <article class="card">
+          <img src="showroom.jpg" alt="Graphite Concrete Tile" class="tile-visual">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px">
+            <div><strong>Noir Marble 60x60</strong><div style="color:var(--muted);font-size:13px">Marble • 600x600 mm</div></div>
+            <div style="color:var(--accent);font-weight:900"></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="interiors.jpg" alt="Graphite Concrete Tile" class="tile-visual">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px">
+            <div><strong>Graphite Concrete</strong><div style="color:var(--muted);font-size:13px">Concrete • 300x600 mm</div></div>
+            <div style="color:var(--accent);font-weight:900"></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="aisles.jpg" alt="Graphite Concrete Tile" class="tile-visual">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px">
+            <div><strong>Onyx Shine</strong><div style="color:var(--muted);font-size:13px">Onyx • 800x800 mm</div></div>
+            <div style="color:var(--accent);font-weight:900"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="block" aria-label="Contact">
+      <h3 style="color:var(--accent); margin:6px 0 8px">Contact Us</h3>
+      <div class="contact-grid">
+        <div>
+          <p class="contact-info">We'd love to hear about your project. Use the form to request a quote or contact us directly.</p>
+          <p class="contact-info"><strong>Address:</strong>Coimbatore
+Eldec-Sel Enterprises 48, Brooke Bond Road, Coimbatore 641001</p>
+          <p class="contact-info"><strong>Phone:</strong> +91 97881 25552</p>
+          <p class="contact-info"><strong>Email:</strong> info@eldecsel.com</p>
+        </div>
+
+        <aside class="contact-card">
+          <form id="contactForm">
+            <input name="name" type="text" placeholder="Your full name" required>
+            <input name="email" type="email" placeholder="Your email" required>
+            <input name="project" type="text" placeholder="Project / tile of interest (optional)">
+            <textarea name="message" rows="5" placeholder="Tell us about your project" required></textarea>
+            <div style="display:flex;gap:8px;align-items:center">
+              <button class="submit" type="submit">Send Request</button>
+              <div id="formStatus" style="color:var(--muted);font-size:13px"></div>
+            </div>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <footer>© 2025 ELDEC-SEL Enterprises — All rights reserved</footer>
+  </div>
+
+<script>
+document.getElementById('menuToggle').addEventListener('click', function(){
+document.getElementById('navbar').classList.toggle('open');
+});
+</script>
+
+<script>
+/* ---------- Hero background slideshow ---------- */
+(function heroSlider(){
+  const layers = Array.from(document.querySelectorAll('.hero .bg-layer'));
+  // initialize backgrounds from data-src
+  layers.forEach(l => { l.style.backgroundImage = `url('${l.dataset.src}')`; });
+  let idx = 0;
+  function show(i){
+    layers.forEach((l, j) => l.classList.toggle('active', j === i));
+  }
+  show(0);
+  setInterval(()=>{ idx = (idx + 1) % layers.length; show(idx); }, 4000);
+})();
+
+/* ---------- About text staggered reveal when in view ---------- */
+(function aboutReveal(){
+  const aboutParas = document.querySelectorAll('.about-para');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        aboutParas.forEach((p, i) => {
+          setTimeout(()=> p.classList.add('show'), i * 180);
+        });
+        io.disconnect();
+      }
+    });
+  }, {threshold: 0.18});
+  const target = document.querySelector('#about-tiles');
+  if(target) io.observe(target);
+})();
+
+/* ---------- Gallery slider (auto-play + controls) ---------- */
+(function gallerySlider(){
+  const track = document.getElementById('sliderTrack');
+  const slides = track.querySelectorAll('.slide');
+  const prev = document.getElementById('prevBtn');
+  const next = document.getElementById('nextBtn');
+  let current = 0;
+  const visible = Math.floor((document.querySelector('.slider').clientWidth) / 300) || 1;
+  const slideWidth = slides[0].getBoundingClientRect().width + 12; // gap
+  // set initial transform
+  function goTo(index){
+    track.style.transform = `translateX(${ -index * slideWidth }px)`;
+  }
+  function nextSlide(){
+    current++;
+    if(current > slides.length - visible) current = 0;
+    goTo(current);
+  }
+  function prevSlide(){
+    current--;
+    if(current < 0) current = Math.max(0, slides.length - visible);
+    goTo(current);
+  }
+  let timer = setInterval(nextSlide, 2800);
+  next.addEventListener('click', ()=>{ clearInterval(timer); nextSlide(); timer = setInterval(nextSlide, 2800); });
+  prev.addEventListener('click', ()=>{ clearInterval(timer); prevSlide(); timer = setInterval(nextSlide, 2800); });
+  // resize handler
+  window.addEventListener('resize', ()=>{ /* recompute widths */ });
+})();
+
+/* ---------- nav link active on scroll ---------- */
+(function navActiveOnScroll(){
+  const links = document.querySelectorAll('nav .navlink');
+  const sections = ['home','about-tiles','products','contact'].map(id => document.getElementById(id));
+  function onScroll(){
+    const y = window.scrollY + 120;
+    sections.forEach((sec, idx) => {
+      if(!sec) return;
+      const top = sec.offsetTop, bottom = top + sec.offsetHeight;
+      links.forEach(l => l.classList.remove('active'));
+      if(y >= top && y < bottom) links[idx].classList.add('active');
+    });
+  }
+  window.addEventListener('scroll', onScroll);
+  onScroll();
+})();
+
+/* ---------- simple form demo handler ---------- */
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const status = document.getElementById('formStatus');
+  status.textContent = 'Sending…';
+  // Simulate network
+  setTimeout(()=>{ status.textContent = 'Thanks — we will contact you soon.'; this.reset(); }, 900);
+});
+
+/* ---------- helper scrollToId ---------- */
+function scrollToId(id){
+  const el = document.getElementById(id);
+  if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+</script>
+</body>
+</html>
